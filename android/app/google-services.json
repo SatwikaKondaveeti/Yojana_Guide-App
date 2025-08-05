@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18373240241",
+    "project_id": "yojanaguideapp-70954",
+    "storage_bucket": "yojanaguideapp-70954.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18373240241:android:f6041207e1f07ff01b8990",
+        "android_client_info": {
+          "package_name": "com.satwika.yojanaguide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtaPAADkjPDrHVrB913VU-XONFM_6thK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
