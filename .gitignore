@@ -12,6 +12,11 @@
 .swiftpm/
 migrate_working_dir/
 
+# API Keys and Sensitive Configuration
+lib/config/ai_config_local.dart
+.env
+*.env
+
 # IntelliJ related
 *.iml
 *.ipr
